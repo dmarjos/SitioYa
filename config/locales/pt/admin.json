@@ -1,0 +1,196 @@
+{
+  "js": {
+    "loading": "Carregando...",
+    "pre_loading": "Pré-carregando...",
+    "cleaning": "Limpando...",
+    "cleaning_all": "Limpando tudo...",
+    "pre_loading_all": "Pré-carregando tudo...",
+    "success_title": "Sucesso!",
+    "error_title": "Erro",
+    "warning_title": "Aviso",
+    "confirm_title": "Confirmar",
+    
+    "errors": {
+      "update_stats": "Erro ao atualizar estatísticas",
+      "clear_cache": "Erro ao limpar o cache",
+      "warm_cache": "Erro ao pré-carregar o cache",
+      "clear_all_cache": "Erro ao limpar todos os caches",
+      "warm_all_cache": "Erro ao pré-carregar os caches",
+      "operation_timeout": "A operação levou mais tempo do que o esperado, mas pode ter sido concluída. Atualize a página para ver o resultado."
+    },
+    
+    "confirm_messages": {
+      "clear_domain_cache": "Tem certeza de que deseja limpar o cache do domínio \"{domain}\"?",
+      "clear_all_cache": "Tem certeza de que deseja limpar TODOS os caches? Esta ação pode afetar o desempenho temporariamente."
+    },
+    
+    "datetime": {
+      "now": "Agora",
+      "today": "Hoje",
+      "close": "Fechar",
+      "previous": "Anterior",
+      "next": "Próximo",
+      "week": "Sem.",
+      "months": ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"],
+      "months_short": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"],
+      "days": ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"],
+      "days_short": ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"],
+      "days_min": ["D", "S", "T", "Q", "Q", "S", "S"]
+    },
+    
+    "users": {
+      "active": "Ativo",
+      "inactive": "Inativo",
+      "delete": "Excluir",
+      "edit": "Editar",
+      "sub_users": "Sub Usuários",
+      "impersonate": "Personificar"
+    },
+    
+    "required_field": "Campo obrigatório",
+    "fix_errors": "Por favor corrija os erros indicados",
+    "invalid_value": "O valor inserido é inválido",
+    "value_range": "O valor inserido deve estar entre {min} e {max}",
+    
+    "process_pending_images": "Por favor processe as imagens pendentes",
+    "url_in_use": "A URL inserida já está em uso",
+    "indicator_changed": "O indicador foi alterado",
+    "indicator_change_error": "Ocorreu um erro ao alterar o indicador",
+    "record_action_success": "{type} foi {action}",
+    "already_exists_replace": "Já existe. Substituir?",
+    "messages_processed": "{count} mensagens foram processadas",
+    
+    "messages": {
+      "select_recipients": "Selecione o(s) destinatário(s)",
+      "processed_successfully": "As mensagens foram processadas com sucesso",
+      "move_to_trash_confirm": "Deseja realmente mover esta mensagem para a lixeira?",
+      "delete_forever_confirm": "Deseja realmente excluir permanentemente esta mensagem?<br/><br/><h2>Esta ação não é reversível!</h2>",
+      "add_attachment": "Adicionar Anexo",
+      "from": "De",
+      "to": "Para"
+    },
+    
+    "table": {
+      "actions": "",
+      "nombre": "Nome",
+      "categoria": "Categoria",
+      "url": "URL",
+      "estado": "Status",
+      "titulo": "Título",
+      "fecha": "Data",
+      "fecha_pub": "Data Pub.",
+      "etiqueta": "Tag",
+      "icono": "Ícone",
+      "galeria": "Galeria",
+      "pais": "País",
+      "abreviacion": "Abrev.",
+      "codigo": "Código",
+      "idioma": "Idioma",
+      "activo": "Ativo",
+      "predeterminado": "Padrão",
+      "archivo": "Arquivo",
+      "extension": "Extensão",
+      "tamano": "Tamanho",
+      "marca": "Marca",
+      "raqueta": "Raquete",
+      "equipo": "Equipe",
+      "torneo": "Torneio",
+      "tipo": "Tipo",
+      "descripcion": "Descrição",
+      "fecha_inicio": "Data Início",
+      "fecha_fin": "Data Fim",
+      "mensaje": "Mensagem",
+      "asunto": "Assunto",
+      "remitente": "Remetente",
+      "destinatario": "Destinatário",
+      "carpeta": "Pasta",
+      "adjuntos": "Anexos",
+      "leido": "Lido",
+      "dominio": "Domínio",
+      "producto": "Produto",
+      "precio": "Preço",
+      "stock": "Estoque",
+      "agrupacion": "Agrupamento",
+      "moneda": "Moeda",
+      "cotizacion": "Cotação",
+      "subcategorias": "Subcategorias",
+      "subagrupaciones": "Subgrupos",
+      "publicado": "Publicado",
+      "accesorios": "Acessórios",
+      "variaciones": "Variações",
+      "url_acceso_publico": "URL de Acesso Público",
+      "modelo": "Modelo",
+      "apellido": "Sobrenome",
+      "email": "Email",
+      "posicion": "Posição",
+      "puntos": "Pontos",
+      "inicio": "Início",
+      "fin": "Fim",
+      "desafiante": "Desafiante",
+      "desafiado": "Desafiado",
+      "fecha_hora": "Data / Hora",
+      "resultado": "Resultado"
+    }
+  },
+  "cache": {
+    "title": "Gerenciamento de Cache",
+    "disabled": "O sistema de cache está desabilitado na configuração",
+    "cleared_domain": "Cache do domínio '%s' limpo com sucesso",
+    "cleared_all": "Todos os caches foram limpos com sucesso",
+    "domain_not_found": "Domínio de cache '%s' não encontrado",
+    "clear_error": "Erro ao limpar cache: %s",
+    "warmed_success": "Cache pré-carregado com sucesso",
+    "warm_error": "Erro ao pré-carregar cache: %s",
+    
+    "dashboard": {
+      "title": "Painel de Cache",
+      "enabled": "Habilitado",
+      "disabled": "Desabilitado",
+      "engine": "Motor",
+      "ttl": "TTL",
+      "statistics": "Estatísticas"
+    },
+    
+    "domains": {
+      "i18n": "Traduções",
+      "models": "Modelos",
+      "plugins": "Plugins",
+      "query": "Consultas",
+      "session": "Sessões",
+      "api": "API",
+      "default": "Padrão"
+    },
+    
+    "stats": {
+      "hits": "Acertos",
+      "misses": "Erros",
+      "sets": "Escritas",
+      "deletes": "Exclusões",
+      "gets": "Leituras",
+      "errors": "Erros",
+      "hit_rate": "Taxa de Acertos"
+    },
+    
+    "redis": {
+      "title": "Status do Redis",
+      "connected": "Conectado",
+      "disconnected": "Desconectado",
+      "host": "Servidor",
+      "port": "Porta",
+      "database": "Banco de Dados",
+      "memory": "Memória Utilizada",
+      "clients": "Clientes Conectados"
+    },
+    
+    "actions": {
+      "clear": "Limpar Cache",
+      "clear_all": "Limpar Tudo",
+      "clear_domain": "Limpar Domínio",
+      "warm": "Pré-carregar Cache",
+      "warm_all": "Pré-carregar Tudo",
+      "refresh_stats": "Atualizar Estatísticas",
+      "confirm_clear": "Tem certeza que deseja limpar este cache?",
+      "confirm_clear_all": "Tem certeza que deseja limpar TODOS os caches?"
+    }
+  }
+}

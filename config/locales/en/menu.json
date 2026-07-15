@@ -1,0 +1,12 @@
+{
+  "home": "Home",
+  "administration": "Administration",
+  "roles": "Roles",
+  "rules": "Rules",
+  "user_list": "User List",
+  "users": "Users",
+  "messages": "Messages",
+  "cache": "Cache",
+  "login_users": "Login Users",
+  "close_all_sessions": "Close All Sessions"
+}

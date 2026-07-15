@@ -1,0 +1,12 @@
+<?php
+$CONFIG=[
+    'Extensions'=>[
+        'Chat'=>[
+            'Enabled'=>false
+        ],
+        'Ftp'=>[
+            'Enabled'=>false,
+            'PassiveMode'=>true
+        ]
+    ]
+];

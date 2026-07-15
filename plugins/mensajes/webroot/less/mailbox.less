@@ -1,0 +1,57 @@
+// main:style.less
+.mailbox {
+    background-color: #ffffff;
+    border: 1px solid @border-color;
+    border-top: 0;
+    padding: 0px;
+    margin-bottom: 20px;
+    table {
+        tr {
+            &.unread {
+                td {
+                    font-weight: bold !important;
+                    color: #000000;
+                    cursor: pointer;
+                    a {
+                        color: #000000;
+                        font-weight: bold !important;
+                    }
+                }
+            }
+            td {
+                color: #000000;
+                a {
+                    color: #000000;
+                    font-weight: normal;
+                    &:hover {
+                        text-decoration: underline;
+                    }
+                }
+            }
+        }
+    }
+}
+.mailbox-header {
+    background-color: #ffffff;
+    border: 1px solid @border-color;
+    border-bottom: 0;
+    padding: 30px 20px 20px 20px;
+    h2 {
+      margin-top: 0px;
+    }
+
+    .mail-tools {
+        width: 70% !important;
+        float: left !important;
+    }
+    .mail-search {
+        float: right !important;
+        width: 30% !important;
+    }
+    .buttons {
+        float: left !important;
+        a, button {
+            padding: 6px 12px !important;
+        }
+    }
+}

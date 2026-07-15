@@ -1,0 +1,13 @@
+{
+    "new_news": "New News Article",
+    "new_tag": "New Tag",
+    "new_category": "New Category",
+    "tab_news": "Article",
+    "tags_label": "Tags",
+    "other_tags": "Other available tags",
+    "published": "Published",
+    "draft_helper": "(\"No\" sets the article as draft)",
+    "created_label": "Created",
+    "publication_date": "Publication date",
+    "fontawesome_icon": "FontAwesome Icon"
+}

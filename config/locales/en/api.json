@@ -1,0 +1,72 @@
+{
+  "success": "Operation successful",
+  "created": "Created successfully",
+  "updated": "Updated successfully",
+  "deleted": "Deleted successfully",
+  "saved": "Saved successfully",
+  "error": {
+    "access_denied": "Access denied",
+    "authentication_failure": "Authentication failure",
+    "action_not_recognized_plugin": "Action not recognized. Format: {format} (example plugins.noticias.manager.obtenerNoticias)",
+    "action_not_recognized_class": "Action not recognized. Format: {format}",
+    "action_not_recognized_method": "Action not recognized. Format: {format}",
+    "method_not_found": "The indicated method does not exist in class {class}"
+  },
+  "auth": {
+    "authentication_failure": "Authentication failed",
+    "no_permission": "You don't have permission to perform this action",
+    "invalid_token": "Invalid authentication token",
+    "token_expired": "Authentication token expired",
+    "session_expired": "Your session has expired",
+    "invalid_credentials": "Invalid credentials",
+    "user_not_found": "User not found",
+    "account_disabled": "Account is disabled",
+    "account_locked": "Account is locked"
+  },
+  "torneos": {
+    "type_required": "You must specify the tournament type",
+    "invalid_type": "Invalid tournament type. Allowed values: {types}",
+    "not_found": "No ongoing tournament of the specified type was found",
+    "tournament_code_required": "You must specify the tournament code",
+    "no_access": "The specified tournament does not exist or you don't have permission to access it",
+    "already_enrolled": "Already enrolled in this tournament",
+    "enrollment_closed": "Enrollment is closed",
+    "max_participants_reached": "Maximum participants reached",
+    "tournament_started": "Tournament has already started",
+    "tournament_ended": "Tournament has ended",
+    "date_code_required": "You must specify the date code",
+    "date_not_found": "The specified date does not exist",
+    "date_no_access": "You don't have permission to access this date",
+    "match_code_required": "You must specify the match code",
+    "match_not_found": "The match does not exist",
+    "match_not_finished": "The match has not finished yet",
+    "invalid_result": "Invalid match result"
+  },
+  "validation": {
+    "required_parameter": "The '{param}' parameter is required",
+    "invalid_parameter": "The '{param}' parameter is invalid",
+    "missing_fields": "Required fields are missing",
+    "invalid_format": "Invalid data format",
+    "invalid_json": "Invalid JSON"
+  },
+  "database": {
+    "connection_error": "Database connection error",
+    "query_error": "Query error",
+    "transaction_failed": "Transaction failed",
+    "record_not_found": "Record not found",
+    "duplicate_entry": "Duplicate entry",
+    "foreign_key_constraint": "Foreign key constraint"
+  },
+  "file": {
+    "upload_failed": "File upload failed",
+    "invalid_type": "File type not allowed",
+    "too_large": "File exceeds maximum size",
+    "not_found": "File not found",
+    "access_denied": "Access denied to file"
+  },
+  "rate_limit": {
+    "exceeded": "You have exceeded the request limit",
+    "try_again_later": "Please try again later",
+    "wait_seconds": "You must wait {seconds} seconds before trying again"
+  }
+}

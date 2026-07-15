@@ -1,0 +1,8 @@
+{
+  "main": "Mensajería",
+  "inbox": "Inbox",
+  "sent": "Enviados",
+  "important": "Importantes",
+  "drafts": "Borradores",
+  "trash": "Papelera"
+}

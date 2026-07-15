@@ -1,0 +1,13 @@
+<?php
+$CONFIG=[
+    "Database"=>[
+        'AutoUpdateSchema'=>true,
+        'master'=>[
+            'Driver'=>'MySQLi',
+            'Host'=>'localhost',
+            'User'=>'sitioya',
+            'Password'=>'sitioya',
+            'Name'=>'sitioya',
+        ]
+    ]
+];

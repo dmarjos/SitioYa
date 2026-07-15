@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KooTable Phase 2 Performance Test</title>
+    <link rel="stylesheet" href="/css/plugins/koshkil/kootable.standalone.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="/js/plugins/koshkil/kootable.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            max-width: 1200px;
+        }
+        h1 { color: #333; }
+        .controls {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f5f5f5;
+            border-radius: 5px;
+        }
+        .controls button {
+            margin: 5px;
+            padding: 10px 15px;
+            cursor: pointer;
+        }
+        .metrics {
+            margin: 20px 0;
+            padding: 15px;
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+        }
+        .metrics h3 { margin-top: 0; }
+        .metric-item {
+            margin: 8px 0;
+            font-family: monospace;
+        }
+        .metric-label { font-weight: bold; }
+        .metric-value { color: #1976d2; }
+    </style>
+</head>
+<body>
+    <h1>KooTable Phase 2 Performance Test</h1>
+    <p>This page demonstrates the Phase 2 optimizations with data-level operations.</p>
+    
+    <div class="controls">
+        <h3>Test Datasets</h3>
+        <button onclick="loadDataset(100)">Load 100 rows</button>
+        <button onclick="loadDataset(500)">Load 500 rows</button>
+        <button onclick="loadDataset(1000)">Load 1,000 rows</button>
+        <button onclick="loadDataset(2000)">Load 2,000 rows</button>
+        <button onclick="loadDataset(5000)">Load 5,000 rows</button>
+        <br>
+        <button onclick="testFilter()">Test Filtering</button>
+        <button onclick="testSort()">Test Sorting</button>
+        <button onclick="testPagination()">Test Pagination</button>
+        <button onclick="clearMetrics()">Clear Metrics</button>
+    </div>
+    
+    <div class="metrics" id="metrics">
+        <h3>Performance Metrics</h3>
+        <div id="metrics-content">
+            <p>Load a dataset to see performance metrics...</p>
+        </div>
+    </div>
+    
+    <table id="test-table" class="kootable table" data-page-size="25" width="100%"></table>
+    
+    <script>
+        // Initialize profiler if available
+        if (!$.koshkilJS.profiler) {
+            $.koshkilJS.profiler = {
+                timers: {},
+                start: function(label) {
+                    this.timers[label] = { start: performance.now() };
+                },
+                stop: function(label) {
+                    if (this.timers[label]) {
+                        this.timers[label].end = performance.now();
+                        this.timers[label].duration = this.timers[label].end - this.timers[label].start;
+                    }
+                },
+                getResult: function(label) {
+                    return this.timers[label] ? this.timers[label].duration : 0;
+                }
+            };
+        }
+        
+        var metrics = {
+            lastLoadTime: 0,
+            lastFilterTime: 0,
+            lastSortTime: 0,
+            lastPageTime: 0,
+            currentRowCount: 0,
+            dataStoreInfo: {}
+        };
+        
+        function generateRandomData(rowCount) {
+            var data = {
+                columns: [
+                    { name: 'id', title: 'ID', sortable: true, filterable: true },
+                    { name: 'name', title: 'Name', sortable: true, filterable: true },
+                    { name: 'email', title: 'Email', sortable: true, filterable: true },
+                    { name: 'age', title: 'Age', sortable: true, filterable: true },
+                    { name: 'city', title: 'City', sortable: true, filterable: true },
+                    { name: 'status', title: 'Status', sortable: true, filterable: true }
+                ],
+                rows: []
+            };
+            
+            var names = ['John', 'Jane', 'Bob', 'Alice', 'Charlie', 'Diana', 'Edward', 'Fiona', 'George', 'Helen'];
+            var cities = ['New York', 'Los Angeles', 'Chicago', 'Houston', 'Phoenix', 'Philadelphia', 'San Antonio', 'San Diego'];
+            var statuses = ['Active', 'Inactive', 'Pending', 'Suspended'];
+            
+            for (var i = 1; i <= rowCount; i++) {
+                data.rows.push({
+                    id: i,
+                    name: names[Math.floor(Math.random() * names.length)] + ' ' + i,
+                    email: 'user' + i + '@example.com',
+                    age: Math.floor(Math.random() * 50) + 20,
+                    city: cities[Math.floor(Math.random() * cities.length)],
+                    status: statuses[Math.floor(Math.random() * statuses.length)]
+                });
+            }
+            
+            return data;
+        }
+        
+        function loadDataset(rowCount) {
+            $.koshkilJS.profiler.start('dataLoad');
+            
+            var data = generateRandomData(rowCount);
+            metrics.currentRowCount = rowCount;
+            
+            var startTime = performance.now();
+            $('#test-table').kooTable('setData', data);
+            var endTime = performance.now();
+            
+            metrics.lastLoadTime = endTime - startTime;
+            
+            // Get DataStore info
+            var kooTableInstance = $('#test-table').data('kooTable');
+            if (kooTableInstance && kooTableInstance.dataStore) {
+                metrics.dataStoreInfo = kooTableInstance.dataStore.getState();
+            }
+            
+            updateMetrics();
+        }
+        
+        function testFilter() {
+            $.koshkilJS.profiler.start('filter');
+            
+            var startTime = performance.now();
+            $('#search-name').val('John').trigger('keyup');
+            var endTime = performance.now();
+            
+            metrics.lastFilterTime = endTime - startTime;
+            updateMetrics();
+        }
+        
+        function testSort() {
+            $.koshkilJS.profiler.start('sort');
+            
+            var startTime = performance.now();
+            $('#test-table thead th[data-field="age"]').click();
+            var endTime = performance.now();
+            
+            metrics.lastSortTime = endTime - startTime;
+            updateMetrics();
+        }
+        
+        function testPagination() {
+            var startTime = performance.now();
+            $('#test-table tfoot li[data-page="2"] a').click();
+            var endTime = performance.now();
+            
+            metrics.lastPageTime = endTime - startTime;
+            updateMetrics();
+        }
+        
+        function updateMetrics() {
+            var html = '<div class="metric-item">' +
+                       '<span class="metric-label">Dataset Size:</span> ' +
+                       '<span class="metric-value">' + metrics.currentRowCount + ' rows</span>' +
+                       '</div>';
+            
+            if (metrics.lastLoadTime > 0) {
+                html += '<div class="metric-item">' +
+                        '<span class="metric-label">Load Time:</span> ' +
+                        '<span class="metric-value">' + metrics.lastLoadTime.toFixed(2) + ' ms</span>' +
+                        '</div>';
+            }
+            
+            if (metrics.lastFilterTime > 0) {
+                html += '<div class="metric-item">' +
+                        '<span class="metric-label">Filter Time:</span> ' +
+                        '<span class="metric-value">' + metrics.lastFilterTime.toFixed(2) + ' ms</span>' +
+                        '</div>';
+            }
+            
+            if (metrics.lastSortTime > 0) {
+                html += '<div class="metric-item">' +
+                        '<span class="metric-label">Sort Time:</span> ' +
+                        '<span class="metric-value">' + metrics.lastSortTime.toFixed(2) + ' ms</span>' +
+                        '</div>';
+            }
+            
+            if (metrics.lastPageTime > 0) {
+                html += '<div class="metric-item">' +
+                        '<span class="metric-label">Page Change Time:</span> ' +
+                        '<span class="metric-value">' + metrics.lastPageTime.toFixed(2) + ' ms</span>' +
+                        '</div>';
+            }
+            
+            if (metrics.dataStoreInfo.totalRawRows) {
+                html += '<hr>' +
+                        '<div class="metric-item">' +
+                        '<span class="metric-label">DataStore State:</span></div>' +
+                        '<div class="metric-item" style="margin-left: 20px;">' +
+                        'Total Rows: ' + metrics.dataStoreInfo.totalRawRows + '<br>' +
+                        'Filtered Rows: ' + metrics.dataStoreInfo.totalProcessedRows + '<br>' +
+                        'Current Page: ' + metrics.dataStoreInfo.currentPage + ' of ' + metrics.dataStoreInfo.totalPages + '<br>' +
+                        'Page Size: ' + metrics.dataStoreInfo.pageSize + '<br>' +
+                        'Active Filters: ' + metrics.dataStoreInfo.activeFilters.length + '<br>' +
+                        'Sort Column: ' + (metrics.dataStoreInfo.sortColumn || 'None') + '<br>' +
+                        'Sort Direction: ' + (metrics.dataStoreInfo.sortDirection || 'None') +
+                        '</div>';
+            }
+            
+            $('#metrics-content').html(html);
+        }
+        
+        function clearMetrics() {
+            metrics = {
+                lastLoadTime: 0,
+                lastFilterTime: 0,
+                lastSortTime: 0,
+                lastPageTime: 0,
+                currentRowCount: 0,
+                dataStoreInfo: {}
+            };
+            updateMetrics();
+        }
+        
+        // Auto-load initial dataset
+        $(document).ready(function() {
+            loadDataset(100);
+        });
+    </script>
+</body>
+</html>

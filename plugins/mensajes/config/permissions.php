@@ -1,0 +1,17 @@
+<?php 
+$PERMISSIONS=[
+    'rules'=>[
+        'mensajes'=>[
+            'name'=>"Mensajeria",
+            'attributes'=>8
+        ],
+    ],
+    'roles'=>[
+        'Mensajeria'=>0,
+    ],
+    'rules_roles'=>[
+        'Mensajeria'=>[
+            'mensajes'=>8,
+        ],
+    ],
+];

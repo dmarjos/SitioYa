@@ -1,0 +1,226 @@
+// main:../style.less
+
+.nav {
+    &.nav-second-level {
+        li {
+            a {
+                padding-left: 42px;
+            }
+        }
+    }
+    &.nav-second-level-woptions {
+        > li.active {
+            border: none;
+        }
+
+        li {
+            border-bottom: none !important;
+            a {
+                padding: 7px 10px 7px 10px;
+                padding-left: 42px;
+            }
+            &.active {
+                background: none !important;
+            }
+            &:last-child {
+              margin-bottom: 10px;
+            }
+        }
+
+        &.collapse[style] {
+          height: auto !important;
+        }
+        .nav-third-level {
+            li {
+                a {
+                    margin-left: 20px !important;
+                }
+                &.active {
+                    border-left: 0px;
+                    background-color: #293846 !important;
+                    a {
+                        margin-left: 20px !important;
+                    }
+                }
+            }
+        }
+    }
+}
+
+body:not(.fixed-sidebar):not(.canvas-menu).mini-navbar {
+    .nav {
+        li {
+            &:hover {
+                > .nav-second-level-woptions {
+                    display: block;
+                    border-radius: 0 2px 2px 0;
+                    min-width: 140px;
+                    height: auto;
+                }
+            }
+        }
+    }
+    .nav-second-level-woptions {
+        display: none;
+    }
+}
+
+.mini-navbar {
+    .nav {
+        li {
+            &:focus {
+                > .nav-second-level-woptions {
+                    display: block;
+                    border-radius: 0 2px 2px 0;
+                    min-width: 140px;
+                    height: auto;
+                }
+            }
+        }
+    }
+    .nav-second-level-woptions {
+        position: absolute;
+        left: 70px;
+        top: 0px;
+        background-color: @nav-bg;
+        padding: 10px 10px 10px 10px;
+        font-size: 12px;
+        li {
+            a {
+                padding: 10px 10px 10px 15px;
+            }
+        }
+    }
+    li {
+        &.active {
+            .nav-second-level-woptions {
+                left: 65px
+            }
+        }
+    }
+}
+
+body {
+    &.mini-navbar {
+        .navbar-default {
+            .nav {
+                > li {
+                    > .nav-second-level-woptions {
+                        li {
+                            a {
+                                font-size: 12px;
+                                border-radius: 3px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    &.fixed-sidebar {
+        &.mini-navbar {
+            .navbar-default {
+                .nav {
+                    > li {
+                        > .nav-second-level-woptions {
+                            li {
+                                a {
+                                    font-size: 12px;
+                                    border-radius: 3px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    &.canvas-menu {
+        &.mini-navbar {
+            .navbar-default {
+                .nav {
+                    > li {
+                        > .nav-second-level-woptions {
+                            li {
+                                a {
+                                    font-size: 13px;
+                                    border-radius: 3px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+.canvas-menu {
+   &.mini-navbar {
+       .nav-second-level-woptions {
+           background: darken(@nav-bg, 3%);
+       }
+       .nav {
+           li {
+               &:focus {
+                   > .nav-second-level-woptions {
+                       display: block;
+                       height: auto;
+                   }
+               }
+           }
+       }
+       .nav-second-level-woptions {
+           li {
+               a {
+                   padding: 7px 10px 7px 52px
+               }
+           }
+           position: relative;
+           padding: 0;
+           font-size: 13px;
+           left: 0px
+       }
+       li {
+           &.active {
+               .nav-second-level-woptions {
+                   left: 0px
+               }
+           }
+       }
+   }
+}
+
+.fixed-sidebar {
+    &.mini-navbar {
+        .nav {
+            li {
+                &:focus {
+                    > .nav-second-level-woptions {
+                        display: block;
+                        height: auto;
+                    }
+                }
+            }
+        }
+        .nav-second-level-woptions {
+            li {
+                a {
+                    padding: 7px 10px 7px 52px
+                }
+            }
+            position: relative;
+            padding: 0;
+            font-size: 13px;
+            left: 0px
+        }
+        li {
+            &.active {
+                .nav-second-level-woptions {
+                    left: 0px
+                }
+            }
+        }
+    }
+}

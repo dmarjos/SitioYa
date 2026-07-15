@@ -1,0 +1,49 @@
+// main:style.less
+
+.mailbox-content{ 
+    background-color: #ffffff;
+    border: 1px solid @border-color;
+    border-top: 0;
+    padding: 0px;
+    margin-bottom: 20px;
+    
+    .tag-list {
+        li {
+            a {
+                background: #ffffff;
+            }
+        }
+    }
+    .attachment {
+        border-top: 1px solid @border-color;
+        padding: 20px;
+        font-size: 12px;
+        .file-box {
+            float: left;
+            margin-left: 3px;
+        }
+    }
+    .mail-body {
+        border-top: 1px solid @border-color;
+        padding: 20px;
+    
+        .form-group {
+            margin-bottom: 5px;
+        }
+        .attachment-container {
+            label {
+                background-color: #e4e4e4;
+                border: 1px solid #aaa;
+                border-radius: 4px;
+                cursor: default;
+                float: left;
+                margin-right: 5px;
+                padding: 0 5px;
+            }
+            a {
+                clear:both;
+            }
+        }
+    }
+}
+  

@@ -1,0 +1,144 @@
+// main:../style.less
+/* footable */
+
+
+.table > thead > tr > th,
+.table > thead > tr > td {
+	padding-bottom:9px !important;
+	border-bottom:1px solid @color_gris_claro !important;
+	border-top: none !important;
+	font-weight:700 !important;
+	font-size:13px !important;
+	line-height:13px;
+	color:@color_gris !important;
+}
+.footable-even {
+	background-color:@color_white !important;
+}
+
+.table > tbody > tr {
+	background-color:@color_white !important;
+	border-color:@color_gris_claro !important;
+	font-weight:400 !important;
+	font-size:13px !important;
+	line-height:13px;
+	color:@color_gris !important;
+	&:hover{
+		color:@color_emp_nd;
+		background-color:@color_gris_claro !important;
+	}
+	td {
+		&.actions {
+			.btn {
+				margin: 0px !important;
+			}
+		}
+		&.indexable-cell {
+			padding-left: 4px !important;
+			padding-right: 4px !important;
+		}
+		[data-role="select_cliente"] {
+			margin-right: 5px;
+		}
+	}
+}
+.table > tbody > tr > th,
+.table > tbody > tr > td {
+	padding-top:12px !important;
+	padding-bottom:8px !important;
+}
+ul.pagination {
+	padding:0px !important;
+	margin-top:15px !important;
+}
+.pagination > li > a, .pagination > li > span {
+	padding:5px 12px 2px 12px !important;
+	color:@color_gris !important;
+	border-color: @color_gris_claro !important;
+}
+.pagination > .active > a, .pagination > .active > a:focus, .pagination > .active > a:hover, .pagination > .active > span, .pagination > .active > span:focus, .pagination > .active > span:hover {
+	background-color:@color_emp_st !important;
+	border-color: @color_emp_st !important;
+	color:@color_white !important;
+}
+.pagination > li:first-child > a, .pagination > li:first-child > span {
+	border-radius:0px !important;
+}
+.pagination > li:last-child > a, .pagination > li:last-child > span  {
+	border-radius:0px;
+}
+
+.footable-filtering > th {
+    &:first-child {
+        border-bottom:1px solid @color_white !important;
+    }
+}
+
+@media (max-width: @screen-xs-max) {
+	.footable-filtering-search .input-group input[type=text] {
+		width: 100% !important;
+	}
+	.footable-filtering .form-group select.form-control2 {
+		width:100% !important;
+		margin-bottom:15px !important;
+		display:block;
+	}
+	.footable-details.table tr td,
+	.footable-details.table tr th {
+		padding:5px 0px !important;
+	}
+}
+
+.table.footable > tbody > tr.footable-empty > td {
+	font-size:14px !important;
+}
+
+.btn-xs {
+	border:1px solid #ddd !important;
+}
+
+.footable {
+	&.table {
+		thead {
+			th,td {
+				&.text-right {
+					text-align: right !important;
+				}
+			}
+		}
+		&.table-mail {
+			.footable-filtering {
+				display:none;
+			}
+		}
+		tbody {
+			tr {
+				&.forfeit {
+					background-color: #e29595 !important;
+				}
+			}
+			td {
+				&.acciones {
+					padding: 8px 0px !important;
+					vertical-align: middle;
+					display: table-cell;
+					button {
+						display: block;
+						float: left;
+					}
+				}
+				select {
+					&.no-padding {
+						padding: 0px !important;
+					}
+					&.cust-padding {
+						&-2 {
+							padding-left: 2px !important;
+							margin-right: 2px !important;
+						}
+					}
+				}
+			}
+		}
+	}
+}

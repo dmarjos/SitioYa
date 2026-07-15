@@ -1,0 +1,17 @@
+//main:../style.less
+.modal-backdrop + .select2-container {
+    z-index: 10000 !important;
+}
+li {
+    &.search-choice{
+        &.search-choice-disabled {
+            display:none;
+        }
+    }
+}
+
+.select2-container--default {
+    .select2-results__option[aria-disabled=true] {
+        display: none;
+    }
+}

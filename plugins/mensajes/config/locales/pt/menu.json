@@ -1,0 +1,8 @@
+{
+  "main": "Mensagens",
+  "inbox": "Caixa de Entrada",
+  "sent": "Enviados",
+  "important": "Importantes",
+  "drafts": "Rascunhos",
+  "trash": "Lixeira"
+}

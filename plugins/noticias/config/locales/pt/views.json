@@ -1,0 +1,13 @@
+{
+    "new_news": "Nova Notícia",
+    "new_tag": "Nova Etiqueta",
+    "new_category": "Nova Categoria",
+    "tab_news": "Notícia",
+    "tags_label": "Etiquetas",
+    "other_tags": "Outras etiquetas disponíveis",
+    "published": "Publicada",
+    "draft_helper": "(\"Não\" coloca a notícia em rascunho)",
+    "created_label": "Criada",
+    "publication_date": "Publicação",
+    "fontawesome_icon": "Ícone FontAwesome"
+}

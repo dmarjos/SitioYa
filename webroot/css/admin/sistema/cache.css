@@ -1,0 +1,64 @@
+/**
+ * Cache Management UI Styles
+ */
+
+.cache-stats-label {
+    color: #676a6c;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 11px;
+}
+
+.cache-widget {
+    padding: 15px 20px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.cache-widget h3 {
+    margin-top: 5px;
+    margin-bottom: 0;
+}
+
+.cache-widget i {
+    opacity: 0.8;
+}
+
+.cache-domain-card {
+    transition: box-shadow 0.3s ease;
+}
+
+.cache-domain-card:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.cache-stat-row {
+    margin-bottom: 15px;
+}
+
+.cache-stat-value {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1ab394;
+}
+
+.cache-stat-value.warning {
+    color: #f8ac59;
+}
+
+.cache-stat-value.danger {
+    color: #ed5565;
+}
+
+.redis-status-badge {
+    font-size: 12px;
+    padding: 4px 8px;
+}
+
+.cache-action-buttons {
+    margin-top: 15px;
+}
+
+.cache-action-buttons .btn {
+    margin-bottom: 5px;
+}

@@ -1,0 +1,139 @@
+//main:../style.less
+.dashbard-1 {
+    .navbar {
+        &.navbar-static-top {
+            &.impersonated {
+                background-color: #8a90b9 !important;
+                color: #222256 !important;
+                width: 100%;
+                .welcome-message,a {
+                    color: #222256 !important;
+                }
+            }
+        }
+    }
+    .wrapper {
+        &.wrapper-content {
+            .padding-top-15 {
+                padding-top: 15px;
+            }
+            .ibox {
+                background-color: @color_white !important;
+                &.title-breadcrumbs {
+                    margin-bottom: 0px;
+                    .ibox-content {
+                        padding-top: 10px;
+                        padding-bottom: 0px;
+                        border-top: 0px;
+                        margin-top: 0px;
+                        margin-bottom: 0px;
+                    }
+                }
+            }
+            .ibox.title-breadcrumbs + .ibox {
+                background-color: @color_white !important;
+                margin-top: 15px;
+                .ibox-content {
+                    border-top: 0px;
+                }
+            }
+        }
+    }
+    .tabs-container {
+        .tab-pane {
+            .panel-body {
+                border-top: 1px solid rgb(231, 234, 236) !important;
+                &.no-bb {
+                    border-bottom: 1px solid rgb(231, 234, 236) !important;
+                }
+            }
+        }
+        .nav {
+            &.nav-tabs {
+                background-color: @color_white;
+                &>li.active>a {
+                    background-color: #fafafa;
+                }
+                &.no-borders {
+                    .panel-body {
+                        border: 0px;
+                    }
+                }
+            }
+        }
+    }
+    .row, {
+        &.no-margin, .no-margin {
+            margin: 0px !important;
+        }
+        &.no-padding, .no-padding {
+            padding: 0px !important;
+        }
+    }
+    .cust-margin-right-2 {
+        margin-right: 2px !important;
+    }
+    .cust-padding-right-2 {
+        padding-right: 2px !important;
+    }
+    .cust-padding-left-2 {
+        padding-left: 2px !important;
+    }
+    .cust-padding-left-0 {
+        padding-left: 0px !important;
+    }
+}
+
+.navbar-default {
+    .sidebar-collapse {
+        .nav {
+            &.metismenu {
+                .nav-header {
+                    &.impersonated {
+                        background-color: #8a90b9 !important;
+                        color: #222256 !important;
+                        width: 100%;
+                        a {
+                            color: #222256 !important;
+                        }
+                    }
+                    .profile-element {
+                        .logo {
+                            width: 100% !important;
+                            text-align: center;
+                            img {
+                                position: relative;
+                                margin: 0 auto;
+                            }
+                        }
+                        .dropdown-toggle {
+                            text-align:center;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.match-select2 {
+    .input-group-addon {
+        height: 28px !important;
+    }
+    .form-control {
+        height: 28px !important;
+        line-height: 24px !important;
+    }
+    button {
+        height: 28px !important;
+        line-height: 24px !important;
+        padding-top: 0px;
+        padding-bottom: 0px;
+    }
+}
+.admin-home {
+    min-height: 105px !important;
+    &.lazur-bg {
+        min-height: 120px !important;
+    }
+}
