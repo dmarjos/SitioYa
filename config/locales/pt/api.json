@@ -1,0 +1,72 @@
+{
+  "success": "Operação bem-sucedida",
+  "created": "Criado com sucesso",
+  "updated": "Atualizado com sucesso",
+  "deleted": "Excluído com sucesso",
+  "saved": "Salvo com sucesso",
+  "error": {
+    "access_denied": "Acesso negado",
+    "authentication_failure": "Falha na autenticação",
+    "action_not_recognized_plugin": "Ação não reconhecida. Formato: {format} (exemplo plugins.noticias.manager.obtenerNoticias)",
+    "action_not_recognized_class": "Ação não reconhecida. Formato: {format}",
+    "action_not_recognized_method": "Ação não reconhecida. Formato: {format}",
+    "method_not_found": "O método indicado não existe na classe {class}"
+  },
+  "auth": {
+    "authentication_failure": "Falha na autenticação",
+    "no_permission": "Você não tem permissão para realizar esta ação",
+    "invalid_token": "Token de autenticação inválido",
+    "token_expired": "Token de autenticação expirado",
+    "session_expired": "Sua sessão expirou",
+    "invalid_credentials": "Credenciais inválidas",
+    "user_not_found": "Usuário não encontrado",
+    "account_disabled": "A conta está desabilitada",
+    "account_locked": "A conta está bloqueada"
+  },
+  "torneos": {
+    "type_required": "Você deve especificar o tipo de torneio",
+    "invalid_type": "Tipo de torneio inválido. Valores permitidos: {types}",
+    "not_found": "Nenhum torneio em andamento do tipo especificado foi encontrado",
+    "tournament_code_required": "Você deve especificar o código do torneio",
+    "no_access": "O torneio indicado não existe ou você não tem permissões para acessá-lo",
+    "already_enrolled": "Você já está inscrito neste torneio",
+    "enrollment_closed": "As inscrições estão encerradas",
+    "max_participants_reached": "Número máximo de participantes atingido",
+    "tournament_started": "O torneio já começou",
+    "tournament_ended": "O torneio terminou",
+    "date_code_required": "Você deve especificar o código da data",
+    "date_not_found": "A data indicada não existe",
+    "date_no_access": "Você não tem permissões para acessar esta data",
+    "match_code_required": "Você deve especificar o código da partida",
+    "match_not_found": "A partida não existe",
+    "match_not_finished": "A partida ainda não terminou",
+    "invalid_result": "Resultado da partida inválido"
+  },
+  "validation": {
+    "required_parameter": "O parâmetro '{param}' é obrigatório",
+    "invalid_parameter": "O parâmetro '{param}' é inválido",
+    "missing_fields": "Campos obrigatórios estão faltando",
+    "invalid_format": "Formato de dados inválido",
+    "invalid_json": "JSON inválido"
+  },
+  "database": {
+    "connection_error": "Erro de conexão com o banco de dados",
+    "query_error": "Erro na consulta",
+    "transaction_failed": "Falha na transação",
+    "record_not_found": "Registro não encontrado",
+    "duplicate_entry": "Entrada duplicada",
+    "foreign_key_constraint": "Restrição de chave estrangeira"
+  },
+  "file": {
+    "upload_failed": "Falha no envio do arquivo",
+    "invalid_type": "Tipo de arquivo não permitido",
+    "too_large": "O arquivo excede o tamanho máximo",
+    "not_found": "Arquivo não encontrado",
+    "access_denied": "Acesso negado ao arquivo"
+  },
+  "rate_limit": {
+    "exceeded": "Você excedeu o limite de solicitações",
+    "try_again_later": "Por favor, tente novamente mais tarde",
+    "wait_seconds": "Você deve aguardar {seconds} segundos antes de tentar novamente"
+  }
+}

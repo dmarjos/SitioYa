@@ -1,0 +1,56 @@
+{
+  "success": {
+    "saved": "Salvo com sucesso",
+    "created": "Criado com sucesso",
+    "updated": "Atualizado com sucesso",
+    "deleted": "Excluído com sucesso",
+    "operation_completed": "A operação foi concluída com sucesso"
+  },
+  "info": {
+    "loading": "Carregando...",
+    "please_wait": "Por favor aguarde...",
+    "processing": "Processando...",
+    "session_closed": "A sessão falsificada foi encerrada"
+  },
+  "user": {
+    "greeting": "Bem-vindo {name}",
+    "login_success": "Você fez login com sucesso",
+    "logout_success": "Você fez logout com sucesso"
+  },
+  "role": {
+    "singular": "papel",
+    "plural": "papéis"
+  },
+  "rule": {
+    "singular": "regra",
+    "plural": "regras"
+  },
+  "category": {
+    "singular": "categoria",
+    "plural": "categorias"
+  },
+  "grouping": {
+    "singular": "agrupamento",
+    "plural": "agrupamentos"
+  },
+  "file": {
+    "singular": "arquivo",
+    "plural": "arquivos",
+    "deleted": "O arquivo foi excluído",
+    "saved": "O arquivo foi salvo com sucesso"
+  },
+  "product": {
+    "singular": "produto",
+    "plural": "produtos",
+    "deleted": "O produto foi excluído"
+  },
+  "tag": {
+    "singular": "etiqueta",
+    "plural": "etiquetas",
+    "deleted": "A etiqueta foi excluída"
+  },
+  "domain": {
+    "singular": "domínio",
+    "plural": "domínios"
+  }
+}

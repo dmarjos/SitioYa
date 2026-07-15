@@ -1,0 +1,491 @@
+// main:main.less
+
+body {
+  background-color: @main-background-color;
+  color: @text-color;
+}
+
+body.boxed-layout {
+  background: @boxed-backgound;
+}
+
+body.boxed-layout #wrapper {
+  background-color: #2f4050;
+  -webkit-box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.75);
+  box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.75);
+}
+.gray-bg {
+  background-color: @gray-bg !important;
+}
+.border-bottom {
+  border-bottom: 1px solid @border-color !important;
+}
+
+.b-r {
+  border-right: 1px solid @border-color;
+}
+
+.hr-line-dashed {
+  border-top: 1px dashed @border-color;
+  color: #ffffff;
+  background-color: #ffffff;
+  height: 1px;
+  margin: 20px 0;
+}
+
+.hr-line-solid {
+  border-bottom: 1px solid @border-color;
+  background-color: rgba(0, 0, 0, 0);
+  border-style: solid !important;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+/* MODAL */
+.modal-content {
+  background-clip: padding-box;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(0, 0, 0, 0);
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  outline: 0 none;
+  position: relative;
+}
+
+.inmodal .modal-body {
+  background: #fff;
+}
+
+.inmodal .modal-icon {
+  color: #e2e3e3;
+}
+
+/* WRAPPERS */
+
+.index-bg{
+  background-color: @gray-bg;
+}
+
+.big-icon {
+  font-size: 160px !important;
+  color: #e5e6e7;
+}
+
+
+/* FOOTER */
+
+.footer {
+  background: none repeat scroll 0 0 #172228;
+  border-top: 1px solid #0094D5;
+  position: absolute;
+  text-align: center;
+  color: #FFF
+}
+
+.footer.fixed_full {
+  background: white;
+  border-top: 1px solid @border-color;
+}
+
+.footer.fixed {
+  background: white;
+  border-top: 1px solid @border-color;
+}
+
+/* TABLES */
+
+.table-bordered {
+  border: 1px solid #EBEBEB;
+}
+
+.table-bordered > thead > tr > th, .table-bordered > thead > tr > td {
+  background-color: #F5F5F6;
+}
+
+.table-bordered > thead > tr > th, .table-bordered > tbody > tr > th, .table-bordered > tfoot > tr > th, .table-bordered > thead > tr > td, .table-bordered > tbody > tr > td, .table-bordered > tfoot > tr > td {
+  border: 1px solid #e7e7e7;
+}
+
+.table > thead > tr > th {
+  border-bottom: 1px solid @border-color;
+}
+
+.table > thead > tr > th, .table > tbody > tr > th, .table > tfoot > tr > th, .table > thead > tr > td, .table > tbody > tr > td, .table > tfoot > tr > td {
+  border-top: 1px solid @border-color;
+}
+
+.table > tbody > tr:hover > th, .table > tbody > tr:hover > td{
+  background-color:@border-color
+}
+
+/* PANELS */
+
+.nav-tabs > li.active > a, .nav-tabs > li.active > a:hover, .nav-tabs > li.active > a:focus {
+  -moz-border-bottom-colors: none;
+  -moz-border-left-colors: none;
+  -moz-border-right-colors: none;
+  -moz-border-top-colors: none;
+  background: none;
+  border-color: #DDDDDD #DDDDDD rgba(0, 0, 0, 0);
+  border-bottom: @gray;
+  border-image: none;
+  border-style: solid;
+  border-width: 1px;
+  color: #555555;
+  cursor: default;
+}
+
+.nav-tabs > li > a {
+  color: #A7B1C2;
+}
+
+.nav-tabs > li > a:hover, .nav-tabs > li > a:focus {
+  background-color: #e6e6e6;
+  color: @text-color;
+}
+
+/* GLOBAL  */
+.border-left-right {
+  border-left: 1px solid @border-color;
+  border-right: 1px solid @border-color;
+}
+
+.border-left{
+  border-left: 1px solid @border-color;
+}
+
+.border-right {
+  border-right: 1px solid @border-color;
+}
+
+img.circle-border {
+  border: 6px solid #FFFFFF;
+  border-radius: 50%;
+}
+
+.branding {
+  float: left;
+  color: #FFFFFF;
+  background-color: @navy;
+}
+
+.icons-box .infont a i {
+  color: @text-color;
+}
+
+.icons-box .infont a {
+  color: #a6a8a9;
+}
+
+.breadcrumb {
+  background-color: #ffffff;
+}
+
+.breadcrumb > li a {
+  color: inherit;
+}
+
+.breadcrumb > .active {
+  color: inherit;
+}
+
+code {
+  background-color: #F9F2F4;
+  color: #ca4440;
+}
+
+.ibox-title {
+  -moz-border-bottom-colors: none;
+  -moz-border-left-colors: none;
+  -moz-border-right-colors: none;
+  -moz-border-top-colors: none;
+  background-color: @ibox-title-bg;
+  border-color: @border-color;
+  border-image: none;
+  border-style: solid solid none;
+  border-width: 4px 0px 0;
+  color: inherit;
+  margin-bottom: 0;
+  padding: 14px 15px 7px;
+  min-height: 48px;
+}
+
+.ibox-content {
+  background-color: @ibox-content-bg;
+  color: inherit;
+  padding: 15px 20px 20px 20px;
+
+  border-color: @border-color;
+  border-image: none;
+  border-style: solid solid none;
+  border-width: 1px 0px;
+  margin:20px 10px;
+}
+
+.ibox-footer {
+  color: inherit;
+  border-top: 1px solid @border-color;
+  background: #ffffff;
+}
+
+.unread td a, .unread td {
+  color: inherit;
+}
+
+.read td a, .read td {
+  color: inherit;
+}
+
+.unread td {
+  background-color: #f9f8f8;
+}
+
+.ibox-heading {
+  background-color: #f3f6fb;
+}
+
+.ibox-tools a {
+   color: #c4c4c4;
+}
+
+.ibox-tools a.btn-primary {
+  color: #fff;
+}
+
+/* BACKGROUNDS */
+
+.gray-bg {
+  background-color: #FFFFFF;
+}
+
+.white-bg {
+  background-color: #ffffff !important;
+}
+
+.navy-bg {
+  background-color: @navy;
+  color: #ffffff;
+}
+
+.blue-bg {
+  background-color: @blue;
+  color: #ffffff;
+}
+
+.lazur-bg {
+  background-color: @lazur;
+  color: #ffffff;
+  &:hover{
+	  background-color: darken(@blue, 3%);
+	  border-color: darken(@blue, 3%);
+  }
+}
+
+.yellow-bg {
+  background-color: @yellow;
+  color: #ffffff;
+}
+
+.red-bg {
+  background-color: @red;
+  color: #ffffff;
+}
+
+.black-bg {
+  background-color: #262626;
+  color: #ffffff;
+}
+
+.panel-primary {
+  border-color: @navy;
+}
+
+.panel-primary > .panel-heading {
+  background-color: @navy;
+  border-color: @navy;
+}
+
+.panel-success {
+  border-color: @blue;
+}
+
+.panel-success > .panel-heading {
+  background-color: @blue;
+  border-color: @blue;
+  color: #ffffff;
+}
+
+.panel-info {
+  border-color: @lazur;
+}
+
+.panel-info > .panel-heading {
+  background-color: @lazur;
+  border-color: @lazur;
+  color: #ffffff;
+}
+
+.panel-warning {
+  border-color: @yellow;
+}
+
+.panel-warning > .panel-heading {
+  background-color: @yellow;
+  border-color: @yellow;
+  color: #ffffff;
+}
+
+.panel-danger {
+  border-color: @red;
+}
+
+.panel-danger > .panel-heading {
+  background-color: @red;
+  border-color: @red;
+  color: #ffffff;
+}
+
+.progress-bar {
+  background-color: @navy;
+}
+
+.progress-bar-navy-light {
+  background-color: #3dc7ab;
+}
+
+.progress-bar-success {
+  background-color: @blue;
+}
+
+.progress-bar-info {
+  background-color: @lazur;
+}
+
+.progress-bar-warning {
+  background-color: @yellow;
+}
+
+.progress-bar-danger {
+  background-color: @red;
+}
+
+/* COLORS */
+
+.text-navy {
+  color: @navy;
+}
+
+.text-primary {
+  color: inherit;
+}
+
+.text-success {
+  color: @blue;
+}
+
+.text-info {
+  color: @lazur;
+}
+
+.text-warning {
+  color: @yellow;
+}
+
+.text-danger {
+  color: @red;
+}
+
+.text-muted {
+  color: #888888;
+}
+
+.simple_tag {
+  background-color: #f3f3f4;
+  border: 1px solid #e7eaec;
+  color: inherit;
+}
+
+.img-shadow {
+  -webkit-box-shadow: 0px 0px 3px 0px rgba(145,145,145,1);
+  -moz-box-shadow: 0px 0px 3px 0px rgba(145,145,145,1);
+  box-shadow: 0px 0px 3px 0px rgba(145,145,145,1);
+}
+
+/* For handle diferent bg color in AngularJS version */
+.dashboards\.dashboard_2 nav.navbar,
+.dashboards\.dashboard_3 nav.navbar,
+.mailbox\.inbox nav.navbar,
+.mailbox\.email_view nav.navbar,
+.mailbox\.email_compose nav.navbar,
+.dashboards\.dashboard_4_1 nav.navbar,
+.metrics nav.navbar, .metrics\.index nav.navbar
+{
+  background: #fff;
+}
+
+/* For handle diferent bg color in MVC version */
+.Dashboard_2 .navbar.navbar-static-top,
+.Dashboard_3 .navbar.navbar-static-top,
+.Dashboard_4_1 .navbar.navbar-static-top,
+.ComposeEmail .navbar.navbar-static-top,
+.EmailView .navbar.navbar-static-top,
+.Inbox .navbar.navbar-static-top,
+.Metrics .navbar.navbar-static-top
+{
+  background: #fff;
+}
+
+
+a.close-canvas-menu {
+  color: #a7b1c2;
+}
+
+a.close-canvas-menu:hover {
+  color: #fff;
+}
+
+/* FULL HEIGHT */
+.fh-column {
+  background: #fff;
+}
+/* WIDGET INDEX */
+.widget {
+  -webkit-box-shadow: 3px 3px 10px 1px rgba(0,0,0,0.5);
+  -moz-box-shadow: 3px 3px 10px 1px rgba(0,0,0,0.5);
+  box-shadow: 3px 3px 10px 1px rgba(0,0,0,0.5);
+}
+.subusuarios-bg {
+  background-color: #F2B154;
+  color: #ffffff;
+}
+.filesystem-bg {
+  background-color: #847CC5;
+  color: #ffffff;
+}
+.noticias-bg {
+  background-color: #F35958;
+  color: #ffffff;
+}
+.productos-bg {
+  background-color: #74B749;
+  color: #ffffff;
+}
+.galerias-bg {
+  background-color: #DE577B;
+  color: #ffffff;
+}
+.sliders-bg {
+  background-color: #61B9FF;
+  color: #ffffff;
+}
+.videos-bg {
+  background-color: #BD854C;
+  color: #ffffff;
+}
+.counter {
+  border: 1px solid gray;
+  border-radius: 4px;
+  margin-left: 10px;
+  padding: 0px 6px 2px 2px;
+}

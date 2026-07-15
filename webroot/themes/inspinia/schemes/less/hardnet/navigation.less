@@ -1,0 +1,120 @@
+// main:main.less
+
+.nav > li > a {
+  color: @nav-text-color;
+}
+
+.nav.navbar-right > li > a {
+  color: #222256;
+}
+.nav.navbar-right > li > span {
+  color: #222256;
+}
+
+.nav > li.active > a {
+  color: #ffffff;
+}
+
+.navbar-default .nav > li > a:hover, .navbar-default .nav > li > a:focus {
+  background-color: darken(@nav-bg, 3%);
+  color: white;
+}
+
+.nav .open > a, .nav .open > a:hover, .nav .open > a:focus {
+  background: #fff;
+}
+
+.nav.navbar-top-links > li > a:hover, .nav.navbar-top-links > li > a:focus {
+  background-color: transparent;
+}
+
+.navbar-default {
+  background-color: transparent;
+  border-color: @nav-bg;
+}
+
+.dropdown-menu {
+  border: medium none;
+  box-shadow: 0 0 3px rgba(86, 96, 117, 0.7);
+}
+
+.nav-header {
+  background: @nav-profil-pattern;
+  background-color: #0094D5 !important;
+}
+
+.metismenu > li.active {
+  border-left: 4px solid darken(@navy, 2%);
+  background: darken(@nav-bg, 3%);
+}
+
+.nav-header a {
+  color: #222256;
+}
+
+.nav-header .text-muted {
+  color: #8095a8;
+}
+
+.fa.arrow:before {
+  content: "\f104";
+}
+
+.active > a > .fa.arrow:before {
+  content: "\f107";
+}
+
+.mini-navbar .nav-second-level {
+  background-color: @nav-bg;
+}
+
+.canvas-menu.mini-navbar .nav-second-level {
+  background: darken(@nav-bg, 3%);
+}
+
+.navbar-default .special_link a {
+  background: @navy;
+  color: white;
+}
+.navbar-default .special_link a:hover {
+  background: #17987e !important;
+  color: white;
+}
+.navbar-default .special_link a span.label{
+  background: #fff;
+  color: @navy;
+}
+
+.navbar-default .landing_link a {
+  background: lighten(@navy, 3%);
+  color: white;
+}
+.navbar-default .landing_link a:hover {
+  background: @navy !important;
+  color: white;
+}
+.navbar-default .landing_link a span.label{
+  background: #fff;
+  color: lighten(@navy, 3%);
+}
+
+.logo-element {
+  color: white;
+}
+
+.navbar-fixed-top {
+  background: #fff;
+  border-bottom: 1px solid #e7eaec !important;
+}
+
+.navbar-fixed-top, .navbar-static-top {
+  background: @gray;
+}
+
+body.mini-navbar .nav-header {
+  background-color: @navy;
+}
+
+body.canvas-menu nav.navbar-static-side {
+  background: #2f4050;
+}

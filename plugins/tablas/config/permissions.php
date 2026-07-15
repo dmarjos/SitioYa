@@ -1,0 +1,31 @@
+<?php 
+$PERMISSIONS=[
+    'rules'=>[
+        'idiomas'=>[
+            'name'=>'Idiomas',
+            'attributes'=>15
+        ],
+        'paises'=>[
+            'name'=>'paises',
+            'attributes'=>15
+        ],
+        'tablas'=>[
+            'name'=>'Tablas Generales',
+            'attributes'=>15
+        ],
+    ],
+    'roles'=>[
+        'Idiomas'=>0,
+        'Paises'=>0,
+    ],
+    'rules_roles'=>[
+        'Idiomas'=>[
+            'tablas'=>8,
+            'idiomas'=>15,
+        ],
+        'Paises'=>[
+            'tablas'=>8,
+            'paises'=>15,
+        ],
+    ],
+];

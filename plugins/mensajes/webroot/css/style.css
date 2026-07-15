@@ -1,0 +1,198 @@
+.mailbox .checkbox {
+  padding-left: 19px;
+}
+.mailbox .checkbox label {
+  display: inline-block;
+  vertical-align: middle;
+  position: relative;
+  padding-left: 5px;
+}
+.mailbox .checkbox label::before {
+  content: "";
+  display: inline-block;
+  position: absolute;
+  width: 17px;
+  height: 17px;
+  left: 0;
+  margin-left: -20px;
+  border: 1px solid #cccccc;
+  border-radius: 3px;
+  background-color: #fff;
+  -webkit-transition: border 0.15s ease-in-out, color 0.15s ease-in-out;
+  -o-transition: border 0.15s ease-in-out, color 0.15s ease-in-out;
+  transition: border 0.15s ease-in-out, color 0.15s ease-in-out;
+}
+.mailbox .checkbox label::after {
+  display: inline-block;
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  left: 0;
+  top: 0;
+  margin-left: -20px;
+  padding-left: 3px;
+  padding-top: 1px;
+  font-size: 11px;
+  color: #555555;
+}
+.mailbox .checkbox input[type="checkbox"] {
+  opacity: 0;
+  z-index: 1;
+  cursor: pointer;
+}
+.mailbox .checkbox input[type="checkbox"]:focus + label::before {
+  outline: thin dotted;
+  outline: 5px auto -webkit-focus-ring-color;
+  outline-offset: -2px;
+}
+.mailbox .checkbox input[type="checkbox"]:checked + label::after {
+  font-family: "FontAwesome";
+  content: "\f00c";
+}
+.mailbox .checkbox input[type="checkbox"]:disabled + label {
+  opacity: 0.65;
+}
+.mailbox .checkbox input[type="checkbox"]:disabled + label::before {
+  background-color: #eeeeee;
+  cursor: not-allowed;
+}
+.mailbox .checkbox.checkbox-circle label::before {
+  border-radius: 50%;
+}
+.mailbox .checkbox.checkbox-inline {
+  margin-top: 0;
+}
+.mailbox .checkbox.checkbox-primary input[type="checkbox"]:checked + label::before {
+  background-color: #337ab7;
+  border-color: #337ab7;
+}
+.mailbox .checkbox.checkbox-primary input[type="checkbox"]:checked + label::after {
+  color: #fff;
+}
+.mailbox .checkbox.checkbox-danger input[type="checkbox"]:checked + label::before {
+  background-color: #d9534f;
+  border-color: #d9534f;
+}
+.mailbox .checkbox.checkbox-danger input[type="checkbox"]:checked + label::after {
+  color: #fff;
+}
+.mailbox .checkbox.checkbox-info input[type="checkbox"]:checked + label::before {
+  background-color: #5bc0de;
+  border-color: #5bc0de;
+}
+.mailbox .checkbox.checkbox-info input[type="checkbox"]:checked + label::after {
+  color: #fff;
+}
+.mailbox .checkbox.checkbox-warning input[type="checkbox"]:checked + label::before {
+  background-color: #f0ad4e;
+  border-color: #f0ad4e;
+}
+.mailbox .checkbox.checkbox-warning input[type="checkbox"]:checked + label::after {
+  color: #fff;
+}
+.mailbox .checkbox.checkbox-success input[type="checkbox"]:checked + label::before {
+  background-color: #5cb85c;
+  border-color: #5cb85c;
+}
+.mailbox .checkbox.checkbox-success input[type="checkbox"]:checked + label::after {
+  color: #fff;
+}
+.mailbox input[type="checkbox"].styled:checked + label:after {
+  font-family: 'FontAwesome';
+  content: "\f00c";
+}
+.mailbox input[type="checkbox"] .styled:checked + label::before {
+  color: #fff;
+}
+.mailbox input[type="checkbox"] .styled:checked + label::after {
+  color: #fff;
+}
+.mailbox {
+  background-color: #ffffff;
+  border: 1px solid #e7eaec;
+  border-top: 0;
+  padding: 0px;
+  margin-bottom: 20px;
+}
+.mailbox table tr.unread td {
+  font-weight: bold !important;
+  color: #000000;
+  cursor: pointer;
+}
+.mailbox table tr.unread td a {
+  color: #000000;
+  font-weight: bold !important;
+}
+.mailbox table tr td {
+  color: #000000;
+}
+.mailbox table tr td a {
+  color: #000000;
+  font-weight: normal;
+}
+.mailbox table tr td a:hover {
+  text-decoration: underline;
+}
+.mailbox-header {
+  background-color: #ffffff;
+  border: 1px solid #e7eaec;
+  border-bottom: 0;
+  padding: 30px 20px 20px 20px;
+}
+.mailbox-header h2 {
+  margin-top: 0px;
+}
+.mailbox-header .mail-tools {
+  width: 70% !important;
+  float: left !important;
+}
+.mailbox-header .mail-search {
+  float: right !important;
+  width: 30% !important;
+}
+.mailbox-header .buttons {
+  float: left !important;
+}
+.mailbox-header .buttons a,
+.mailbox-header .buttons button {
+  padding: 6px 12px !important;
+}
+.mailbox-content {
+  background-color: #ffffff;
+  border: 1px solid #e7eaec;
+  border-top: 0;
+  padding: 0px;
+  margin-bottom: 20px;
+}
+.mailbox-content .tag-list li a {
+  background: #ffffff;
+}
+.mailbox-content .attachment {
+  border-top: 1px solid #e7eaec;
+  padding: 20px;
+  font-size: 12px;
+}
+.mailbox-content .attachment .file-box {
+  float: left;
+  margin-left: 3px;
+}
+.mailbox-content .mail-body {
+  border-top: 1px solid #e7eaec;
+  padding: 20px;
+}
+.mailbox-content .mail-body .form-group {
+  margin-bottom: 5px;
+}
+.mailbox-content .mail-body .attachment-container label {
+  background-color: #e4e4e4;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  cursor: default;
+  float: left;
+  margin-right: 5px;
+  padding: 0 5px;
+}
+.mailbox-content .mail-body .attachment-container a {
+  clear: both;
+}
+/*# sourceMappingURL=./style.css.map */

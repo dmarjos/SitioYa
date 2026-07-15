@@ -1,0 +1,56 @@
+{
+  "success": {
+    "saved": "Guardado exitosamente",
+    "created": "Creado exitosamente",
+    "updated": "Actualizado exitosamente",
+    "deleted": "Eliminado exitosamente",
+    "operation_completed": "La operación se ha completado exitosamente"
+  },
+  "info": {
+    "loading": "Cargando...",
+    "please_wait": "Por favor espere...",
+    "processing": "Procesando...",
+    "session_closed": "Se ha cerrado la sesión suplantada"
+  },
+  "user": {
+    "greeting": "Bienvenido {name}",
+    "login_success": "Ha iniciado sesión exitosamente",
+    "logout_success": "Ha cerrado sesión exitosamente"
+  },
+  "role": {
+    "singular": "rol",
+    "plural": "roles"
+  },
+  "rule": {
+    "singular": "regla",
+    "plural": "reglas"
+  },
+  "category": {
+    "singular": "categoría",
+    "plural": "categorías"
+  },
+  "grouping": {
+    "singular": "agrupación",
+    "plural": "agrupaciones"
+  },
+  "file": {
+    "singular": "archivo",
+    "plural": "archivos",
+    "deleted": "El archivo ha sido eliminado",
+    "saved": "El archivo se ha guardado exitosamente"
+  },
+  "product": {
+    "singular": "producto",
+    "plural": "productos",
+    "deleted": "El producto ha sido eliminado"
+  },
+  "tag": {
+    "singular": "etiqueta",
+    "plural": "etiquetas",
+    "deleted": "La etiqueta ha sido eliminada"
+  },
+  "domain": {
+    "singular": "dominio",
+    "plural": "dominios"
+  }
+}

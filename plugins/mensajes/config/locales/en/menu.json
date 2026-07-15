@@ -1,0 +1,8 @@
+{
+  "main": "Messaging",
+  "inbox": "Inbox",
+  "sent": "Sent",
+  "important": "Important",
+  "drafts": "Drafts",
+  "trash": "Trash"
+}

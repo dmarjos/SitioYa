@@ -1,0 +1,12 @@
+<?php
+$RULES=[
+    ["rule"=>'^admin/mensajes/(inbox|papelera|enviados|importantes|borradores)$',"target"=>'/admin/mensajes/carpetas/listado/$1',"flags"=>'L,NC'],
+    ["rule"=>'^admin/mensajes/(inbox|papelera|enviados|importantes|borradores)/imprimir/([0-9]*)$',"target"=>'/admin/mensajes/mensajes/ver/$1/$2/1',"flags"=>'L,NC'],
+    ["rule"=>'^admin/mensajes/borradores/continuar/([0-9]*)$',"target"=>'/admin/mensajes/mensajes/nuevo/null/$1',"flags"=>'L,NC'],
+    ["rule"=>'^admin/mensajes/(inbox|papelera|enviados|importantes|borradores)/(responder|ver)/([0-9]*)$',"target"=>'/admin/mensajes/mensajes/$2/$1/$3',"flags"=>'L,NC'],
+    ["rule"=>'^admin/mensajes/(inbox|papelera|enviados|importantes|borradores)/([a-z\-_])$',"target"=>'/admin/mensajes/carpetas/listado/$1/$2',"flags"=>'L,NC'],
+    ["rule"=>'^admin/mensajes/enviar/([0-9]*)$',"target"=>'/admin/mensajes/mensajes/nuevo/$1',"flags"=>'L,NC'],
+    ["rule"=>'^admin/mensajes/descargar_adjunto/([0-9]*)$',"target"=>'/admin/mensajes/adjuntos/download/$1',"flags"=>'L,NC'],
+    ["rule"=>'^admin/mensajes/descargar_adjuntos/([0-9]*)$',"target"=>'/admin/mensajes/adjuntos/download-all/$1',"flags"=>'L,NC'],
+    ["rule"=>'^admin/mensajes/enviar$',"target"=>'/admin/mensajes/mensajes/nuevo',"flags"=>'L,NC'],
+];

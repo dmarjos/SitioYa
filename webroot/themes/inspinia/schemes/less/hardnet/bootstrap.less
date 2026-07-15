@@ -1,0 +1,61 @@
+// main:main.less
+
+.dashbard-1 {
+    .navbar {
+        &.navbar-static-top {
+            &.impersonated {
+                background-color: #0094D5 !important;
+                color: #222256 !important;
+                .welcome-message,a {
+                    color: #222256 !important;
+                }
+            }
+        }
+    }
+    .wrapper {
+        &.wrapper-content {
+            .ibox {
+                background-color: @color_white !important;
+            }
+            .ibox.title-breadcrumbs + .ibox {
+                background-color: @color_white !important;
+            }
+        }
+    }
+    .tabs-container {
+        .tab-pane {
+            .panel-body {
+                border-top: 1px solid rgb(231, 234, 236) !important;
+                &.no-bb {
+                    border-bottom: 1px solid rgb(231, 234, 236) !important;
+                }
+            }
+        }
+        .nav {
+            &.nav-tabs {
+                background-color: @color_white;
+                &>li.active>a {
+                    background-color: #fafafa;
+                }
+            }
+        }
+    }
+}
+
+.navbar-default {
+    .sidebar-collapse {
+        .nav {
+            &.metismenu {
+                .nav-header {
+                    &.impersonated {
+                        background-color: #0094D5 !important;
+                        color: #222256 !important;
+                        a {
+                            color: #222256 !important;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

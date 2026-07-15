@@ -1,0 +1,9 @@
+<div id="blueimp-gallery" class="blueimp-gallery" data-start-slideshow="false">
+    <div class="slides"></div>
+    <h3 class="title"></h3>
+    <a class="prev">&lt;</a>
+    <a class="next">&gt;</a>
+    <a class="close">&times;</a>
+    <a class="play-pause"></a>
+    <ol class="indicator"></ol>
+</div>

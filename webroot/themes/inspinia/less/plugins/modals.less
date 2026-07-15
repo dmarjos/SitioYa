@@ -1,0 +1,36 @@
+//main:../style.less
+.modal {
+    .modal-dialog {
+        @media (min-width: @screen-sm-min) {
+            &.modal-sm {
+                width: 90% !important;
+            }
+        }
+
+        @media (min-width: @screen-md-min) {
+            &.modal-md {
+                width: 50% !important;
+            }
+        }
+
+        @media (min-width: @screen-lg-min) {
+            &.modal-lg {
+                width: 90% !important;
+            }
+        }
+    }
+}
+.modal-body {
+    &.modal-tutorial {
+        padding: 10px 10px 30px !important;
+        .tabs-container {
+            margin: 0px;
+            padding: 0px !important;
+            .tab-content {
+                .tab-pane {
+                    padding: 20px !important;
+                }
+            }
+        }
+    }
+}

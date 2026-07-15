@@ -1,0 +1,1 @@
+<table {rule_or_role role="Superusuario" rule="drivers.edit"} data-can-edit="1"{/rule_or_role}{rule_or_role role="Superusuario" rule="drivers.add"} data-can-add="1"{/rule_or_role} {rule_or_role role="Superusuario" rule="drivers.delete"} data-can-delete="1"{/rule_or_role} class="footable table table-stripped" id="drivers-producto"></table>

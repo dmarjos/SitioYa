@@ -1,0 +1,20 @@
+<?php
+$CONFIG=[
+    'System'=>[
+        'Web'=>[
+            'Rewrite'=>[
+                ["rule"=>'^resources/js/controllers/([^\.]*)\.js$',"target"=>'/$1?before_create=javascript',"flags"=>"NC","debug"=>false],
+                ["rule"=>'^admin/usuarios/(editar|listado)/([0-9]*)$',"target"=>'/admin/sistema/usuarios/$1/$2?subusuarios=1',"flags"=>'L,NC'],
+                ["rule"=>'^admin/sistema/subusuarios/listado/([0-9]*)$',"target"=>'/admin/sistema/usuarios/listado/$1?subusuarios=1&readonly=1',"flags"=>'L,NC'],
+                ["rule"=>'^admin/usuarios/(editar|listado)$',"target"=>'/admin/sistema/usuarios/$1?subusuarios=1',"flags"=>'L,NC'],
+                ["rule"=>'^direcciones/([a-z\-0-9]*)$',"target"=>'/guia-calle?calle=$1',"flags"=>'L,NC'],
+                ["rule"=>'^direcciones/([a-z\-0-9]*)/y/([a-z\-0-9]*)$',"target"=>'/guia-calle/?calle1=$1&calle2=$2',"flags"=>'L,NC'],
+                ["rule"=>'^direcciones/([a-z\-0-9]*)/y/([a-z\-0-9]*)/([a-z\-0-9]*)$',"target"=>'/guia-calle/?calle1=$1&calle2=$2&negocio=$3',"flags"=>'L,NC'],
+                ["rule"=>'^direcciones/([a-z\-0-9]*)/([a-z\-0-9]*)$',"target"=>'/guia-calle/?calle=$1&altura=$2',"flags"=>'L,NC'],
+                ["rule"=>'^direcciones/([a-z\-0-9]*)/([a-z\-0-9]*)/local/([a-z\-0-9]*)$',"target"=>'/guia-calle/?calle=$1&altura=$2&local=$3',"flags"=>'L,NC'],
+                ["rule"=>'^negocios/([a-z\-0-9]*)$',"target"=>'/negocios?nombre=$1',"flags"=>'L,NC'],
+                ["rule"=>'^categorias/([a-z\-0-9]*)$',"target"=>'/categorias?nombre=$1',"flags"=>'L,NC'],
+            ]
+        ]
+    ]
+];

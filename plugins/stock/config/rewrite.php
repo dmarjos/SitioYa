@@ -1,0 +1,12 @@
+<?php
+$RULES=[
+    ["rule"=>'^admin/stock/categorias/nueva/([0-9]*)$',"target"=>'/admin/stock/categorias/editar?parent=$1',"flags"=>'L,NC'],
+    ["rule"=>'^admin/stock/categorias/nueva$',"target"=>'/admin/stock/categorias/editar',"flags"=>'L,NC'],
+    ["rule"=>'^admin/stock/agrupaciones/nueva/([0-9]*)$',"target"=>'/admin/stock/agrupaciones/editar?parent=$1',"flags"=>'L,NC'],
+    ["rule"=>'^admin/stock/agrupaciones/nueva$',"target"=>'/admin/stock/agrupaciones/editar',"flags"=>'L,NC'],
+    ["rule"=>'^admin/stock/productos/listado$',"target"=>'/admin/stock/manager/listado',"flags"=>'L,NC'],
+    ["rule"=>'^admin/stock/productos/nuevo$',"target"=>'/admin/stock/manager/editar',"flags"=>'L,NC'],
+    ["rule"=>'^admin/stock/productos/editar/([0-9]*)$',"target"=>'/admin/stock/manager/editar/$1',"flags"=>'L,NC'],
+    ["rule"=>'^admin/stock/productos/([0-9]*)/accesorios$',"target"=>'/admin/stock/manager/accesorios/$1',"flags"=>'L,NC'],
+    ["rule"=>'^admin/stock/productos/([0-9]*)/variaciones$',"target"=>'/admin/stock/variaciones/editar/$1',"flags"=>'L,NC'],
+];

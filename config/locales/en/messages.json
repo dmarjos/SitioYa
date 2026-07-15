@@ -1,0 +1,56 @@
+{
+  "success": {
+    "saved": "Saved successfully",
+    "created": "Created successfully",
+    "updated": "Updated successfully",
+    "deleted": "Deleted successfully",
+    "operation_completed": "The operation has been completed successfully"
+  },
+  "info": {
+    "loading": "Loading...",
+    "please_wait": "Please wait...",
+    "processing": "Processing...",
+    "session_closed": "The impersonated session has been closed"
+  },
+  "user": {
+    "greeting": "Welcome {name}",
+    "login_success": "You have logged in successfully",
+    "logout_success": "You have logged out successfully"
+  },
+  "role": {
+    "singular": "role",
+    "plural": "roles"
+  },
+  "rule": {
+    "singular": "rule",
+    "plural": "rules"
+  },
+  "category": {
+    "singular": "category",
+    "plural": "categories"
+  },
+  "grouping": {
+    "singular": "grouping",
+    "plural": "groupings"
+  },
+  "file": {
+    "singular": "file",
+    "plural": "files",
+    "deleted": "The file has been deleted",
+    "saved": "The file has been saved successfully"
+  },
+  "product": {
+    "singular": "product",
+    "plural": "products",
+    "deleted": "The product has been deleted"
+  },
+  "tag": {
+    "singular": "tag",
+    "plural": "tags",
+    "deleted": "The tag has been deleted"
+  },
+  "domain": {
+    "singular": "domain",
+    "plural": "domains"
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "require": {
+        "smarty/smarty": "^4.3",
+        "pusher/pusher-php-server": "^6.1",
+        "phpoffice/phpspreadsheet": "^1.12"
+    }
+}
